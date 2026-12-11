@@ -515,6 +515,57 @@
       "use_openai_response_api": true,
       "default_reasoning_effort": "low",
       "temperature_constraint": "fixed"
+    },
+    {
+      "model_name": "gpt-6.2-astra",
+      "friendly_name": "OpenAI (GPT-6.2 Astra)",
+      "aliases": [
+        "astra-6.2",
+        "gpt6.2-astra",
+        "6.2-astra"
+      ],
+      "intelligence_score": 22,
+      "description": "GPT-6.2 Astra (1M context, 922K max input, 128K output) - Reasoning model for coding, computer use and document editing. Effort low to max.",
+      "context_window": 1050000,
+      "max_output_tokens": 128000,
+      "supports_extended_thinking": true,
+      "supports_system_prompts": true,
+      "supports_streaming": true,
+      "supports_function_calling": true,
+      "supports_json_mode": true,
+      "supports_images": true,
+      "supports_temperature": true,
+      "max_image_size_mb": 20.0,
+      "use_openai_response_api": true,
+      "default_reasoning_effort": "medium",
+      "allow_code_generation": true,
+      "temperature_constraint": "fixed"
+    },
+    {
+      "model_name": "gpt-6.3-astra",
+      "friendly_name": "OpenAI (GPT-6.3 Astra)",
+      "aliases": [
+        "astra",
+        "astra-6.3",
+        "gpt6.3-astra",
+        "6.3-astra"
+      ],
+      "intelligence_score": 22,
+      "description": "GPT-6.3 Astra (1M context, 922K max input, 128K output) - OpenAI flagship reasoning model for hard coding, design and research work. Effort low to max.",
+      "context_window": 1050000,
+      "max_output_tokens": 128000,
+      "supports_extended_thinking": true,
+      "supports_system_prompts": true,
+      "supports_streaming": true,
+      "supports_function_calling": true,
+      "supports_json_mode": true,
+      "supports_images": true,
+      "supports_temperature": true,
+      "max_image_size_mb": 20.0,
+      "use_openai_response_api": true,
+      "default_reasoning_effort": "medium",
+      "allow_code_generation": true,
+      "temperature_constraint": "fixed"
     }
   ]
 }
